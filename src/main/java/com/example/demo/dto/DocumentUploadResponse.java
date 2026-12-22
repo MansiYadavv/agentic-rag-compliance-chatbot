@@ -5,6 +5,7 @@ public record DocumentUploadResponse(
         String fileName,
         String contentType,
         long fileSize,
-        String message
+        String message,
+          String extractedText
 ) {
 }
